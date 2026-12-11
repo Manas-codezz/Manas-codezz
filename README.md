@@ -11,7 +11,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-manas--codezz-181717?style=flat&logo=github)](https://github.com/manas-codezz)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Manas%20Kukreja-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/manaskukreja29/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-mk--codezz-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/mk-codezz/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-mk--codezz-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/mk_codezz/)
 
 </div>
 
@@ -107,9 +107,9 @@ I regularly practise Data Structures and Algorithms to improve my logical thinki
 
 <div align="center">
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/mk-codezz?theme=dark&font=Fira+Code&ext=heatmap)](https://leetcode.com/u/mk-codezz/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/mk-codezz?theme=dark&font=Fira+Code&ext=heatmap)](https://leetcode.com/u/mk_codezz/)
 
-[**Visit My LeetCode Profile →**](https://leetcode.com/u/mk-codezz/)
+[**Visit My LeetCode Profile →**](https://leetcode.com/u/mk_codezz/)
 
 </div>
 
